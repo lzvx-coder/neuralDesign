@@ -1,0 +1,13 @@
+# Python
+*.py text eol=lf
+
+# JSON / JSONL
+*.json text eol=lf
+*.jsonl text eol=lf
+
+# Markdown
+*.md text eol=lf
+
+# YAML
+*.yml text eol=lf
+*.yaml text eol=lf
